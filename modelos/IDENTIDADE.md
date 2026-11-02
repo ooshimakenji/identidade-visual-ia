@@ -1,6 +1,6 @@
 # Identidade: <nome da persona ou marca>
 
-> Bíblia de identidade visual. Toda geração cola os blocos fixos daqui, **iguais**. Atualizar só com geração aprovada nas portas (skill `identidade-visual-ia`). Ao lado deste arquivo: as imagens de referência e o `registro.md`.
+> Ficha de identidade visual. Toda geração cola os blocos fixos daqui, **iguais**. Atualizar só com geração aprovada nas portas (skill `identidade-visual-ia`). Ao lado deste arquivo: as imagens de referência e o `registro.md`.
 
 ## Quem é
 - **Papel e tom:**

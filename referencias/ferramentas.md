@@ -1,6 +1,6 @@
 # Ferramentas: o adaptador do Gemini (testado) e como avaliar qualquer outra
 
-O método (bíblia, pacote, conferência, registro) não depende da ferramenta. O que muda de uma para outra:
+O método (ficha, pacote, conferência, registro) não depende da ferramenta. O que muda de uma para outra:
 - como se anexa a referência;
 - onde se escolhe a proporção;
 - como se baixa o arquivo;
@@ -26,7 +26,7 @@ Responder as 8 perguntas, com fonte, e anotar no `FONTE.md`:
 4. **Marca d'água:** visível? Invisível (SynthID e afins)? Ela não pode ser apagada.
 5. **Cota e custo:** quanto rende por dia ou por real; o que acontece quando acaba.
 6. **Download em resolução cheia:** qual botão, qual formato, para onde vai o arquivo.
-7. **Histórico:** a conversa fica salva? Guardar o link na bíblia, para retomar.
+7. **Histórico:** a conversa fica salva? Guardar o link na ficha, para retomar.
 8. **Modelos:** qual usar para realismo e qual para rapidez.
 
 Depois, um teste curto: gerar a folha de personagem de uma persona que já existe e conferir o rosto contra a imagem-base. Se a ferramenta não segura o rosto com a folha anexada, ela não serve para o método.

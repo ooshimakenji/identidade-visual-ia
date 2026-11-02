@@ -2,7 +2,7 @@
 
 Persona de IA de um projeto de vídeo de afiliado (casa e decoração, temporada de Natal, 31/10 a 02/11/2026). O projeto é privado: a persona, a conta e os arquivos ficam lá. Aqui ficam os passos, os prompts que funcionaram e os números. As imagens não foram copiadas.
 
-## A bíblia (resumo)
+## A ficha (resumo)
 - **Quem é:** apresentadora jovem, rápida, tom de amiga que conta um segredo. **Apresenta, não testemunha.**
 - **Aparência:** uma linha só. O rosto é a referência anexada, não o texto.
 - **Lugar fixo:** quarto claro e minimalista; selfie no celular, sorriso cúmplice.

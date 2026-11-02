@@ -7,7 +7,7 @@ description: Gera imagens e clipes de IA mantendo a MESMA identidade visual (mes
 
 **O gerador não lembra a geração anterior. O Claude lembra.**
 
-A skill faz o Claude guardar a identidade de uma persona (ou marca) num arquivo, a **bíblia**, e transformar cada pedido num **pacote de geração** que funciona em qualquer ferramenta. O pacote diz:
+A skill faz o Claude guardar a identidade de uma persona (ou marca) num arquivo, a **ficha de identidade**, e transformar cada pedido num **pacote de geração** que funciona em qualquer ferramenta. O pacote diz:
 - o que anexar;
 - o prompt, com os blocos fixos colados;
 - os ajustes da ferramenta;
@@ -18,7 +18,7 @@ Depois de gerar, o Claude confere o resultado e registra a geração.
 Serve para imagem parada e para o clipe animado feito a partir dela. O método é o mesmo em qualquer gerador. O **Gemini** é o único testado de ponta a ponta (31/10 e 01/11/2026). Os demais passam pelo checklist de `referencias/ferramentas.md` antes do primeiro uso.
 
 ## Os 6 passos
-1. **Bíblia.** Abrir a bíblia da persona (`IDENTIDADE.md` no projeto).
+1. **Ficha.** Abrir a ficha de identidade da persona (`IDENTIDADE.md` no projeto).
    - Se não existir, criar a partir de `modelos/IDENTIDADE.md` e gerar as folhas de referência **antes** de qualquer cena (`referencias/identidade.md`).
 2. **Objetivo.** Qual frase do roteiro, ou qual uso, a imagem ilustra? Sem resposta, não gera.
 3. **Pacote.** Montar no formato abaixo, com os blocos fixos colados **iguais**.
@@ -52,7 +52,7 @@ Serve para imagem parada e para o clipe animado feito a partir dela. O método �
 - **Rótulo de IA sempre.** Quanto mais real a imagem, mais obrigatório.
 
 ## Formato do pacote de geração
-Entregar sempre assim, mesmo quando o próprio Claude vai gerar. O pacote fica salvo em `pacotes/NNN-<cena>.md`, ao lado da bíblia, com o mesmo número da linha do registro.
+Entregar sempre assim, mesmo quando o próprio Claude vai gerar. O pacote fica salvo em `pacotes/NNN-<cena>.md`, ao lado da ficha, com o mesmo número da linha do registro.
 
 ```
 PACOTE: <persona> / <cena> / <data>
@@ -75,7 +75,7 @@ Pacote de **clipe**: mesmo cabeçalho, com ação, câmera e estado final no lug
 ## Mapa
 | arquivo | quando abrir |
 |---|---|
-| `referencias/identidade.md` | persona nova; bíblia; folhas de personagem e de cenário |
+| `referencias/identidade.md` | persona nova; ficha; folhas de personagem e de cenário |
 | `referencias/prompt-imagem.md` | montar o prompt de qualquer imagem |
 | `referencias/produto-fiel.md` | cena com produto real; conferência e bloqueadores |
 | `referencias/clipe.md` | animar uma imagem aprovada |

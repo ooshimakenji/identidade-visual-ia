@@ -1,7 +1,7 @@
 # Prompt de imagem
 
 ## Ordem dos blocos
-1. **Persona:** bloco fixo da bíblia, colado igual.
+1. **Persona:** bloco fixo da ficha, colado igual.
 2. **Produto,** se houver: bloco fixo do produto, colado igual (ver abaixo).
 3. **Cena:** uma ação, o lugar e o enquadramento.
 4. **Câmera:** lente, luz e película.
@@ -40,7 +40,7 @@ flat on the table, new and clean.
 - Detalhes de fidelidade e quantidade: `produto-fiel.md`.
 
 ## Câmera: dirigir o plano
-- **Lente:** selfie de celular ≈ 26 mm; retrato, 50 mm. São os 2 valores usados. Para outros planos não há medida: escolher, registrar e, se funcionar, gravar na "câmera padrão" da bíblia.
+- **Lente:** selfie de celular ≈ 26 mm; retrato, 50 mm. São os 2 valores usados. Para outros planos não há medida: escolher, registrar e, se funcionar, gravar na "câmera padrão" da ficha.
 - **Luz:** luz do dia pela janela; abajur amarelo à noite.
 - **Película:** "smartphone photo, natural HDR" (celular) ou "Kodak Portra 400" (mais cinema).
 - **Enquadramento:** dizer o plano (close, meio corpo, corpo inteiro) e onde está a câmera.
@@ -61,7 +61,7 @@ leve ruído de câmera de celular. Sem texto.
   - Defeito é mancha, acne, cicatriz, machucado, olheira forçada ou sujeira. Isso não entra.
 - **Defeito nunca vai no produto.**
 - **Nada de mofo, umidade ou sujeira:** passa a ideia de descuido e contradiz uma persona aspiracional ("casa bonita").
-- **O nível de imperfeição é da persona**, definido na bíblia:
+- **O nível de imperfeição é da persona**, definido na ficha:
   - mínimo: cabo do carregador na cama, cama meio desfeita, selfie levemente torta;
   - médio: tomada e interruptor aparentes, almofada amassada, controle no sofá;
   - alto: ímãs na geladeira, louça, pano de prato pendurado.

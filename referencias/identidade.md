@@ -1,6 +1,6 @@
-# Bíblia de identidade e folhas de referência
+# Ficha de identidade e folhas de referência
 
-## O que é a bíblia
+## O que é a ficha de identidade
 É o arquivo `IDENTIDADE.md` do projeto, ao lado das imagens da persona (por exemplo, `persona/IDENTIDADE.md`). Ela guarda tudo o que precisa sair igual em toda geração:
 - quem é a persona, em poucas linhas;
 - as **imagens de referência**: o que são e quando anexar cada uma;
@@ -60,7 +60,7 @@ espaço vazio onde um produto possa ser colocado>. Photorealistic, smartphone ph
 
 ## Roupa nova
 - **A roupa de cena entra por texto** no bloco da persona. A folha guarda a roupa neutra.
-- **Roupa que vai se repetir:** depois da 1ª geração aprovada com ela, a imagem vira a referência dessa roupa ("Roupas aprovadas" na bíblia).
+- **Roupa que vai se repetir:** depois da 1ª geração aprovada com ela, a imagem vira a referência dessa roupa ("Roupas aprovadas" na ficha).
 - **Roupa que é o produto** (persona vestindo o que se vende): a referência é a foto do anúncio, e valem as regras de `produto-fiel.md`.
 
 ## Persona nova, do zero
@@ -71,15 +71,15 @@ espaço vazio onde um produto possa ser colocado>. Photorealistic, smartphone ph
    - lugar fixo;
    - nível de imperfeição do ambiente: mínimo (aspiracional), médio (casa real) ou alto (aconchego).
 2. **Conferir as proibições antes de gerar** (`plataformas.md`): nada de pessoa real, figura pública ou sósia; nada de menor de 18 anos.
-   - **Nome:** buscar o nome exato no TikTok, no Instagram, no Shopee Video e na web, e anotar o resultado na bíblia.
+   - **Nome:** buscar o nome exato no TikTok, no Instagram, no Shopee Video e na web, e anotar o resultado na ficha.
    - Em 31/10, todo "<nome> + palavra do nicho" testado já existia (4 de 4). Por isso o nome da persona não leva a palavra do nicho.
 3. **Gerar a imagem-base** com o prompt de realismo (`prompt-imagem.md`): 1 pacote por geração, cada uma registrada. O dono escolhe.
    - Em 31/10, as "3 prévias" foram **uma para cada persona candidata** (A, B e C), e o dono escolheu a B.
    - Para uma persona só, gerar de novo (mudando uma coisa por vez) até o dono aprovar uma.
 4. **Gerar a folha de personagem** a partir da base e conferir o rosto.
 5. **Gerar a folha de cenário.**
-6. **Preencher a bíblia:** blocos fixos, roupas, câmera e links das conversas.
+6. **Preencher a ficha:** blocos fixos, roupas, câmera e links das conversas.
 7. **Só agora começar as cenas.**
 
 ## Uma persona, uma conta
-A diretriz brasileira do Shopee Video proíbe "o mesmo personagem de IA (anfitrião de IA) em várias contas". Uma conta nova exige uma persona nova, com bíblia própria.
+A diretriz brasileira do Shopee Video proíbe "o mesmo personagem de IA (anfitrião de IA) em várias contas". Uma conta nova exige uma persona nova, com ficha própria.

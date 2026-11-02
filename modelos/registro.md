@@ -1,6 +1,6 @@
 # Registro de gerações: <persona>
 
-Uma linha por geração, inclusive as reprovadas: a reprovada é a que ensina. O pacote completo (anexos e prompt) fica em `pacotes/NNN-<cena>.md`, ao lado da bíblia, com o mesmo número da linha.
+Uma linha por geração, inclusive as reprovadas: a reprovada é a que ensina. O pacote completo (anexos e prompt) fica em `pacotes/NNN-<cena>.md`, ao lado da ficha, com o mesmo número da linha.
 
 As 2 linhas abaixo são **exemplo de preenchimento, não registro real**. Apagar ao copiar.
 
@@ -12,4 +12,4 @@ As 2 linhas abaixo são **exemplo de preenchimento, não registro real**. Apagar
 **Regras do registro:**
 - Mudar **uma** coisa por tentativa e escrever qual foi.
 - **Bloqueador é anotado pelo nome:** produto mudou, rosto mudou, roupa mudou, mão ou rosto deformados, texto desenhado, objeto sumiu ou apareceu, persona fala.
-- O que funcionou vira bloco fixo na bíblia. O que falhou 2 vezes vira regra no projeto (ou na skill, se for geral).
+- O que funcionou vira bloco fixo na ficha. O que falhou 2 vezes vira regra no projeto (ou na skill, se for geral).

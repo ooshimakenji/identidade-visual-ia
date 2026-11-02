@@ -4,7 +4,7 @@ Skill do [Claude Code](https://claude.com/claude-code) para gerar imagens e clip
 
 > O gerador não lembra a geração anterior. O Claude lembra.
 
-O Claude guarda a identidade da persona num arquivo, a *bíblia*. Para cada cena, monta um **pacote de geração**: o que anexar, o prompt com os blocos fixos, os ajustes da ferramenta e o que reprova. Depois confere o resultado lado a lado com a referência e registra a geração.
+O Claude guarda a identidade da persona num arquivo, a *ficha de identidade*. Para cada cena, monta um **pacote de geração**: o que anexar, o prompt com os blocos fixos, os ajustes da ferramenta e o que reprova. Depois confere o resultado lado a lado com a referência e registra a geração.
 
 - **Testado de ponta a ponta no Gemini** (Create image e Veo), de 31/10 a 02/11/2026. Outro gerador passa por um checklist antes do 1º uso (`referencias/ferramentas.md`).
 - **Feita para vídeo de produto com persona de IA** (afiliados). Regras de fidelidade da Shopee e do TikTok, rótulo de IA e licença comercial estão em `referencias/plataformas.md`. Regra de plataforma muda: reconfira a fonte antes de confiar.
