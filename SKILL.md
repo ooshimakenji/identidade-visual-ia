@@ -1,6 +1,6 @@
 ---
 name: identidade-visual-ia
-description: Gera imagens e clipes de IA mantendo a MESMA identidade visual (mesmo rosto, roupa, cenário e estilo) e o produto fiel ao anúncio, em qualquer gerador (Gemini testado; ChatGPT, Firefly, Midjourney e API pelo checklist). Use quando pedirem "gerar a persona", "mesmo rosto", "personagem consistente", "folha de personagem", "character sheet", "cena com o produto", "criar persona nova", "animar a imagem" ou "clipe a partir da imagem", ou ao montar qualquer prompt de imagem ou vídeo para conteúdo com persona de IA.
+description: Gera imagens e clipes de IA mantendo a MESMA identidade visual (mesmo rosto, roupa, cenário e estilo) e o produto fiel ao anúncio, em qualquer gerador (Gemini testado em imagem e vídeo; ChatGPT testado em imagem; Firefly, Midjourney e API pelo checklist). Use quando pedirem "gerar a persona", "mesmo rosto", "personagem consistente", "folha de personagem", "character sheet", "cena com o produto", "criar persona nova", "animar a imagem" ou "clipe a partir da imagem", ou ao montar qualquer prompt de imagem ou vídeo para conteúdo com persona de IA.
 ---
 
 # identidade-visual-ia
@@ -15,7 +15,7 @@ A skill faz o Claude guardar a identidade de uma persona (ou marca) num arquivo,
 
 Depois de gerar, o Claude confere o resultado e registra a geração.
 
-Serve para imagem parada e para o clipe animado feito a partir dela. O método é o mesmo em qualquer gerador. O **Gemini** é o único testado de ponta a ponta (31/10 e 01/11/2026). Os demais passam pelo checklist de `referencias/ferramentas.md` antes do primeiro uso.
+Serve para imagem parada e para o clipe animado feito a partir dela. O método é o mesmo em qualquer gerador. O **Gemini** é o único testado de ponta a ponta (31/10 e 01/11/2026). O **ChatGPT** foi testado só em imagem (10/12/2026, 1 folha de personagem); o vídeo da OpenAI (Sora) foi descontinuado. Os demais passam pelo checklist de `referencias/ferramentas.md` antes do primeiro uso.
 
 ## Os 6 passos
 1. **Ficha.** Abrir a ficha de identidade da persona (`IDENTIDADE.md` no projeto).
@@ -25,7 +25,7 @@ Serve para imagem parada e para o clipe animado feito a partir dela. O método �
    - Prompt: `referencias/prompt-imagem.md`.
    - Cena com produto real: `referencias/produto-fiel.md`.
 4. **Gerar** na ferramenta (`referencias/ferramentas.md`).
-   - Com a extensão do Chrome, o Claude opera o Gemini.
+   - Com a extensão do Chrome, o Claude opera o Gemini ou o ChatGPT (só imagem).
    - Sem ela, o dono cola o pacote e devolve o arquivo.
 5. **Conferir antes de usar.**
    - Lado a lado com a referência: `scripts/conferir.py`.

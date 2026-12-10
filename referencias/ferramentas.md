@@ -16,7 +16,8 @@ O método (ficha, pacote, conferência, registro) não depende da ferramenta. O 
 | Firefly Video (Adobe) | não testado | É o único marcado "Comercialmente seguro" pela Adobe. 1 geração grátis por dia, segundo vídeo de terceiro, não conferido |
 | Modelos de parceiros no Firefly (Kling, Veo, Seedance) | **Kling fora** | Os termos do Kling (§4.6) proíbem uso comercial sem permissão por escrito, e o §4.5 exige a marca dele. Para parceiros, a Adobe diz que a decisão de uso comercial é do criador |
 | Google Flow | não testado | 50 créditos por dia, segundo vídeo de terceiro, não conferido |
-| ChatGPT (imagem) e Sora (vídeo) | **termos lidos 10/12; geração não testada** | Pergunta 3 respondida (`plataformas.md`, "Licença comercial"). Pergunta 4: os termos não falam de marca d'água nem C2PA, então conferir no arquivo baixado. Perguntas 1, 2 e 5 a 8 e o teste da folha ficam para quando o Chrome estiver conectado |
+| **ChatGPT: Criar imagem** (plano Plus, GPT-6.2) | **testado** 10/12 (1 folha de personagem) | Segurou o rosto da imagem-base na folha de 3 painéis. 16:9 pelo prompt deu 1672×941. ~15 s. PNG com manifesto C2PA, sem marca visível. Checklist completo no "Adaptador ChatGPT" abaixo |
+| Sora (vídeo da OpenAI) | **fora: descontinuado** | `sora.chatgpt.com` mostra "Sora is no longer available" e só oferece exportar dados; o "+" do ChatGPT não tem vídeo (conferido em 10/12). Blogs dão o fim em 26/04/2026, sem substituto. Clipe continua no Gemini (Veo) |
 | Midjourney e outros | não testados | Passar pelo checklist abaixo antes do primeiro uso. Não afirmar recurso que não foi conferido |
 
 ## Checklist para qualquer gerador novo (antes do 1º uso)
@@ -85,6 +86,32 @@ Ferramentas da extensão Claude in Chrome: `tabs_context_mcp`, `navigate`, `find
 - **Não funcionaram:**
   - `Clipboard.SetImage` do PowerShell (o shell não acessa a área de transferência da sessão);
   - ler o canvas da imagem gerada (fica "tainted").
+
+## Adaptador ChatGPT (chatgpt.com), operado pelo Claude no Chrome
+Testado em 10/12/2026, plano Plus, com 1 geração: a folha de personagem da persona do caso real, a partir da imagem-base.
+O rosto, as sardas, o sorriso e os cachos bateram com a base. É 1 amostra: refazer a conferência a cada cena.
+
+Checklist:
+1. **Referências:** "+" → "Criar imagem" e depois `file_upload` no input **"Anexar fotos"** (o `find` acha; não clicar em
+   "Adicionar fotos e arquivos", que abre a janela nativa). 1 anexo testado; mais de 1 **não testado**. O anexo é
+   **reduzido no envio** (1536×2752 virou 1143×2048).
+2. **Proporção:** pelo prompt. "16:9" no texto deu 1672×941. Não apareceu seletor. 9:16 **não testado**.
+3. **Licença:** `plataformas.md`, "Licença comercial".
+4. **Marca d'água:** nenhuma visível. O PNG traz **manifesto C2PA** da OpenAI (`c2pa`, `jumb` e `OpenAI` nos bytes do
+   arquivo). Não remover; o rótulo de IA continua obrigatório.
+5. **Cota:** não medida. O dono já viu "Limite de gerações atingido" numa conversa antiga.
+6. **Download:** clicar na imagem → botão **"Baixar"**. O PNG chega em segundos na pasta Downloads, com o título que
+   o ChatGPT dá à imagem (ex.: "Retrato triplo em estúdio com cachos.png"). Achar pela diferença da listagem.
+7. **Histórico:** a conversa ganha link (`chatgpt.com/c/<id>`) logo depois do envio. Guardar na ficha.
+8. **Modelos:** o seletor mostrava "GPT-6.2"; não houve escolha de modelo de imagem.
+
+Operação:
+- **Galeria de estilos:** ao entrar em "Criar imagem" aparece uma galeria ("Em alta", "Modelos"). Não clicar: no Gemini,
+  um estilo clicado entrava na imagem. **Não testado** no ChatGPT.
+- **Prompt:** clicar na caixa e usar `type`. Mandar pelo botão de enviar.
+- **Esperar a imagem:** procurar `main img` com `alt` diferente de "Anexo do usuário" (o anexo também é `img`).
+- Na imagem gerada há o botão **"Editar"**, para corrigir um defeito na mesma conversa. **Não testado.**
+- **Vídeo: não existe** (o Sora foi descontinuado; ver a tabela).
 
 ### Sem o Chrome
 O dono cola o pacote no Gemini, na ordem de anexos do pacote, e devolve o arquivo. O Claude confere (`conferir.py`) e registra. O método não muda.
