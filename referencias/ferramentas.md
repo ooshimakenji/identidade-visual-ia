@@ -16,7 +16,8 @@ O método (ficha, pacote, conferência, registro) não depende da ferramenta. O 
 | Firefly Video (Adobe) | não testado | É o único marcado "Comercialmente seguro" pela Adobe. 1 geração grátis por dia, segundo vídeo de terceiro, não conferido |
 | Modelos de parceiros no Firefly (Kling, Veo, Seedance) | **Kling fora** | Os termos do Kling (§4.6) proíbem uso comercial sem permissão por escrito, e o §4.5 exige a marca dele. Para parceiros, a Adobe diz que a decisão de uso comercial é do criador |
 | Google Flow | não testado | 50 créditos por dia, segundo vídeo de terceiro, não conferido |
-| ChatGPT, Midjourney e outros | não testados | Passar pelo checklist abaixo antes do primeiro uso. Não afirmar recurso que não foi conferido |
+| ChatGPT (imagem) e Sora (vídeo) | **termos lidos 10/12; geração não testada** | Pergunta 3 respondida (`plataformas.md`, "Licença comercial"). Pergunta 4: os termos não falam de marca d'água nem C2PA, então conferir no arquivo baixado. Perguntas 1, 2 e 5 a 8 e o teste da folha ficam para quando o Chrome estiver conectado |
+| Midjourney e outros | não testados | Passar pelo checklist abaixo antes do primeiro uso. Não afirmar recurso que não foi conferido |
 
 ## Checklist para qualquer gerador novo (antes do 1º uso)
 Responder as 8 perguntas, com fonte, e anotar no `FONTE.md`:

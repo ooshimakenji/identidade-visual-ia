@@ -56,3 +56,12 @@ Publicada em 16/06/2026; lida no app em 01/11.
   - **o que proíbe:** usar o conteúdo gerado para treinar modelo de IA, além das condutas listadas na Generative AI Prohibited Use Policy;
   - **o que não diz:** nada que conceda ou proíba, de forma explícita, o uso comercial. Ao contrário do Kling, não há proibição;
   - os "termos adicionais do Gemini Apps" não foram achados. Os resumos de terceiros discordam sobre haver licença comercial explícita. **Reler a fonte se os termos mudarem.**
+- **ChatGPT e Sora (OpenAI):** lidos na fonte em 10/12/2026: Terms of Use ROW, que valem para o Brasil (em vigor desde 01/01/2026); Usage Policies (20/11/2026); Service Terms (13/11/2026); Sharing & Publication Policy (2022).
+  - **o que diz:** "you … own the Output", com a ressalva "to the extent permitted by applicable law". Não há cláusula que proíba o uso comercial de imagem ou vídeo. Só a **voz** do ChatGPT é "for non-commercial use only" (Service Terms §8);
+  - **o que proíbe:**
+    - apresentar o Output como feito por humano;
+    - reproduzir a aparência de pessoa real sem consentimento (Service Terms §6);
+    - usar o Output para treinar modelo concorrente;
+  - **rótulo:** a Sharing Policy pede indicar que é IA "in a way no user could reasonably miss". O rótulo de IA desta skill já cumpre;
+  - **Sora:** não tem termos próprios (`/policies/sora-terms` dá 404). Fica no §6 dos Service Terms. Cameo e conteúdo de outros usuários do feed só valem dentro do Sora;
+  - **não achado:** marca d'água, C2PA ou metadado de procedência. Conferir no próprio arquivo baixado.
